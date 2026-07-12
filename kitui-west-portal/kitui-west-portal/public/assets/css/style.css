@@ -1,0 +1,49 @@
+/* ===== Kitui West Constituency Portal — Kenyan parliamentary theme ===== */
+:root {
+  --gov-green: #14532d;
+  --gov-green-light: #16a34a;
+  --gov-red: #b91c1c;
+  --gov-black: #111827;
+  --gov-gold: #ca8a04;
+}
+
+body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+
+.text-gov { color: var(--gov-green) !important; }
+.btn-gov { background: var(--gov-green); color: #fff; border: none; }
+.btn-gov:hover { background: var(--gov-green-light); color: #fff; }
+.letter-spacing { letter-spacing: 3px; }
+
+.gov-topbar { background: var(--gov-black); border-bottom: 3px solid var(--gov-red); }
+.gov-navbar { background: var(--gov-green); }
+.gov-footer { background: var(--gov-black); }
+.gov-footer a { text-decoration: none; }
+.gov-footer a:hover { color: #fff !important; }
+
+.hero {
+  background: linear-gradient(135deg, rgba(17,24,39,.92), rgba(20,83,45,.88)),
+              repeating-linear-gradient(45deg, #14532d 0 20px, #0f3d21 20px 40px);
+  min-height: 420px;
+}
+
+.page-header { background: linear-gradient(90deg, var(--gov-green), #0f3d21); border-bottom: 4px solid var(--gov-gold); }
+
+.stat-cards { margin-top: -40px; position: relative; z-index: 5; }
+.stat-card { border: none; box-shadow: 0 4px 14px rgba(0,0,0,.08); border-top: 3px solid var(--gov-green-light); }
+
+.project-card { transition: transform .15s ease, box-shadow .15s ease; }
+.project-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,.12) !important; }
+
+.badge.status-completed { background: var(--gov-green-light); }
+.badge.status-ongoing { background: var(--gov-gold); }
+.badge.status-planned { background: #64748b; }
+
+.mp-message { border-left: 5px solid var(--gov-green) !important; }
+.mp-message-content { white-space: normal; line-height: 1.8; }
+
+.floating-contacts { position: fixed; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 1050; }
+.floating-contacts .btn { width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+
+.admin-body { background: #f1f5f9; }
+.admin-sidebar { background: var(--gov-black); min-height: 100vh; width: 230px; flex-shrink: 0; }
+.admin-sidebar .nav-link:hover { color: #fff !important; background: rgba(255,255,255,.08); border-radius: 6px; }
